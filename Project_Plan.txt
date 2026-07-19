@@ -1,0 +1,7 @@
+Project Name : PMO Office
+
+Phase 1 : Requirement Analysis
+Phase 2 : Design
+Phase 3 : Development
+Phase 4 : Testing
+Phase 5 : Deployment
